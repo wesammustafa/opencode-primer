@@ -9,6 +9,7 @@
 | **Playwright** | Browser automation — DOM, network, screenshots, accessibility | local | [playwright.md](playwright.md) |
 | **Context7** | Live, version-pinned library docs piped into the prompt | remote | [context7.md](context7.md) |
 | **Sentry** | Errors, traces, releases | remote (OAuth) | [sentry.md](sentry.md) |
+| **Floo** | Deploy and run production web apps: hosting, Postgres, auth, jobs, storage | remote | [floo.md](floo.md) |
 | **Grep by Vercel** | Code search across public GitHub | remote | [grep.md](grep.md) |
 
 ## When to add an MCP server
