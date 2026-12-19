@@ -10,6 +10,7 @@
 | **Context7** | Live, version-pinned library docs piped into the prompt | remote | [context7.md](context7.md) |
 | **Sentry** | Errors, traces, releases | remote (OAuth) | [sentry.md](sentry.md) |
 | **Grep by Vercel** | Code search across public GitHub | remote | [grep.md](grep.md) |
+| **Health Vietnam** | Bilingual medical guides, clinical calculators, Vietnam healthcare directory | remote | [health-vietnam.md](health-vietnam.md) |
 
 ## When to add an MCP server
 
