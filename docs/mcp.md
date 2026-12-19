@@ -174,6 +174,7 @@ Step-by-step setup guides live in [`../mcp-servers/`](../mcp-servers/):
 | **Context7** | Live, version-pinned library docs | remote | [`context7.md`](../mcp-servers/context7.md) |
 | **Sentry** | Errors, traces, releases | remote (OAuth) | [`sentry.md`](../mcp-servers/sentry.md) |
 | **Grep by Vercel** | Code search across GitHub | remote | [`grep.md`](../mcp-servers/grep.md) |
+| **Health Vietnam** | Medical guides, clinical calculators, Vietnam directory | remote | [`health-vietnam.md`](../mcp-servers/health-vietnam.md) |
 
 > ⚠️ **Warning:** the `mcp.grep.app` endpoint has been flaky (returning 504 as of 2026-07-05). See the [walkthrough](../mcp-servers/grep.md) and Vercel's [announcement post](https://vercel.com/blog/grep-a-million-github-repositories-via-mcp) for details.
 

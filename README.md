@@ -649,6 +649,7 @@ Featured walkthroughs in [`mcp-servers/`](./mcp-servers/):
 | [Context7](./mcp-servers/context7.md) | Live, version-pinned library docs piped into the prompt |
 | [Sentry](./mcp-servers/sentry.md) | Errors, traces, releases |
 | [Grep by Vercel](./mcp-servers/grep.md) | Code search across GitHub |
+| [Health Vietnam](./mcp-servers/health-vietnam.md) | Medical guides, clinical calculators, Vietnam directory |
 
 > ⚠️ **Token budget:** MCP tools land in the model's tool surface every turn — heavy servers can easily eat 10K+ tokens of context. Disable noisy tools with the `tools` map (e.g. `"github_*": false`).
 
